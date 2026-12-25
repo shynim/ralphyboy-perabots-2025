@@ -1,1 +1,4 @@
 worlds/.pera bots.wbproj
+
+__pycache__/
+.DS_Store
